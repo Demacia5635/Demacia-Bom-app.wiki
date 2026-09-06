@@ -1,4 +1,4 @@
-# Api Doc v1.0.0
+# Api Doc v1.1.0
 **Here is a list of all the api calls in v1 will be updated for minor and patch versions**
 **Parts, Bom and Work order will come in json in the format from the database**
 
@@ -20,19 +20,19 @@ check if there is a connection to the db
 Get all the parts on the database sorted based on the ID
 ***
 
-## /api/db/part/id/{partID}
+## /api/db/part/id/{id}
 ### Gets a part from the database
 ### $\color{blue}{\text{GET}}$
 Gets a specific part from the database based on the part ID (part ID of the database not onshape).
 ***
 
-## /api/db/part/id/{partID}
+## /api/db/part/id/{id}
 ### Create / Modify a part from the database
 ### $\color{Green}{\text{POST}}$
 Modify a part from the database if does not exists create one
 ***
 
-## /api/db/part/id/{partID}
+## /api/db/part/id/{id}
 ### Delete a part from the database
 ### $\color{Red}{\text{DELETE}}$
 Delete a part from the database
@@ -62,13 +62,13 @@ Delete a part from the database
 Get all the boms on the database sorted based on the ID
 ***
 
-## /api/db/bom/id/{bomID}
+## /api/db/bom/id/{id}
 ### Gets a bom from the database
 ### $\color{blue}{\text{GET}}$
 Gets a specific bom from the database based on the bom ID.
 ***
 
-## /api/db/bom/id/{bomID}
+## /api/db/bom/id/{id}
 ### Create / Modify a bom from the database
 ### $\color{Green}{\text{POST}}$
 Modify a bom from the database if does not exists create one
@@ -80,19 +80,19 @@ Modify a bom from the database if does not exists create one
 Delete a bom from the database
 ***
 
-## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
+## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID}
 ### Gets a bom from the db
 ### $\color{blue}{\text{GET}}$
-Get a specific bom from the database based on the document ID, wvm Type, wvm ID and element ID
+Get a specific bom from the database based on the document ID, wvm Type, wvm ID, element ID and bom ID
 ***
 
-## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
+## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID}
 ### Create / Modify a bom from the database
 ### $\color{Green}{\text{POST}}$
 Modify a bom from the database if does not exists create one
 ***
 
-## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
+## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID
 ### Delete a bom from the database
 ### $\color{Red}{\text{DELETE}}$
 Delete a bom from the database
@@ -164,26 +164,8 @@ Gets the onshape data of a part
 Modify a part data in onshape if found
 ***
 
-## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Delete  a part data to onshape
-### $\color{Red}{\text{DELETE}}$
-Delete a part data in onshape if found
-***
-
 ## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
 ### Gets a bom data from onshape
 ### $\color{blue}{\text{GET}}$
 Gets the onshape data of a bom
-***
-
-## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
-### Modify a bom data to onshape
-### $\color{Green}{\text{POST}}$
-Modify a bom data in onshape if found
-***
-
-## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
-### Delete bom data to onshape
-### $\color{Red}{\text{DELETE}}$
-Delete a bom data in onshape if found
 ***
