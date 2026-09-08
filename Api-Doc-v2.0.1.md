@@ -1,5 +1,5 @@
-# Api Doc v2.0.0
-**Here is a list of all the API calls in v2.0.0 updated from the server routes.**
+# Api Doc v2.0.1
+**Here is a list of all the API calls in v2.0.1 updated from the server routes.**
 
 ***
 
@@ -270,7 +270,7 @@ Checks connection health/status with the configured Google Drive service.
 ***
 
 ## /api/drive/file/id/{fileID}
-### Get file metadata/content from Google Drive
+### Get file content from Google Drive
 ### $\color{blue}{\text{GET}}$
 Gets a specific file from Google Drive using its unique file ID.
 
@@ -278,7 +278,7 @@ Gets a specific file from Google Drive using its unique file ID.
 
 ## /api/drive/file/name/{fileName}/mime/{mimeType}/folder/{folderID}
 ### Upload file to Google Drive
-### $\color{blue}{\text{GET}}$
+### $\color{Green}{\text{POST}}$
 Uploads raw file content to a specific folder on Google Drive.
 
 ***
@@ -291,6 +291,6 @@ Deletes a file from Google Drive by its file ID.
 ***
 
 ## /api/drive/folder/id/{folderID}
-### Get files from Google Drive folder
+### Get files metadata from Google Drive folder
 ### $\color{blue}{\text{GET}}$
 Retrieves a list of files contained inside a specified Google Drive folder.
