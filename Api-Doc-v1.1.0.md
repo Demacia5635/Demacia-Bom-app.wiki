@@ -1,171 +1,296 @@
-# Api Doc v1.1.0
-**Here is a list of all the api calls in v1 will be updated for minor and patch versions**
-**Parts, Bom and Work order will come in json in the format from the database**
+# Api Doc v2.0.0
+**Here is a list of all the API calls in v2.0.0 updated from the server routes.**
+
+***
 
 ## /api
-### Default api call
+### Default API call
 ### $\color{blue}{\text{GET}}$
-will check authorization of the call
+Will check authorization of the call.
+
 ***
 
 ## /api/db
 ### Gets a connection to the database
 ### $\color{blue}{\text{GET}}$
-check if there is a connection to the db
+Check if there is a connection to the DB.
+
 ***
 
 ## /api/db/part/all
 ### Gets all the parts from the database
 ### $\color{blue}{\text{GET}}$
-Get all the parts on the database sorted based on the ID
+Get all the parts on the database.
+
 ***
 
 ## /api/db/part/id/{id}
 ### Gets a part from the database
 ### $\color{blue}{\text{GET}}$
-Gets a specific part from the database based on the part ID (part ID of the database not onshape).
+Gets a specific part from the database based on the part ID.
+
 ***
 
 ## /api/db/part/id/{id}
 ### Create / Modify a part from the database
 ### $\color{Green}{\text{POST}}$
-Modify a part from the database if does not exists create one
+Modify a part from the database; if it does not exist, create one.
+
 ***
 
 ## /api/db/part/id/{id}
 ### Delete a part from the database
 ### $\color{Red}{\text{DELETE}}$
-Delete a part from the database
+Delete a part from the database.
+
 ***
 
 ## /api/db/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Gets a part from the db
+### Gets a part from the db by Onshape key
 ### $\color{blue}{\text{GET}}$
-Get a specific part from the database based on the document ID, wvm Type, wvm ID, element ID and part ID (onshape part ID).
+Get a specific part from the database based on document ID, wvm Type, wvm ID, element ID, and part ID.
+
 ***
 
 ## /api/db/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Create / Modify a part from the database
+### Create / Modify a part from the database by Onshape key
 ### $\color{Green}{\text{POST}}$
-Modify a part from the database if does not exists create one
+Modify a part in the database by Onshape key; if it does not exist, create one.
+
 ***
 
 ## /api/db/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Delete a part from the database
+### Delete a part from the database by Onshape key
 ### $\color{Red}{\text{DELETE}}$
-Delete a part from the database
+Delete a part from the database based on Onshape key.
+
 ***
 
 ## /api/db/bom/all
-### Gets all the boms from the database
+### Gets all the BOMs from the database
 ### $\color{blue}{\text{GET}}$
-Get all the boms on the database sorted based on the ID
+Get all the BOMs in the database.
+
 ***
 
 ## /api/db/bom/id/{id}
-### Gets a bom from the database
+### Gets a BOM from the database
 ### $\color{blue}{\text{GET}}$
-Gets a specific bom from the database based on the bom ID.
+Gets a specific BOM from the database based on the BOM ID.
+
 ***
 
 ## /api/db/bom/id/{id}
-### Create / Modify a bom from the database
+### Create / Modify a BOM from the database
 ### $\color{Green}{\text{POST}}$
-Modify a bom from the database if does not exists create one
+Modify a BOM from the database; if it does not exist, create one.
+
 ***
 
-## /api/db/bom/id/{bomID}
-### Delete a bom from the database
+## /api/db/bom/id/{id}
+### Delete a BOM from the database
 ### $\color{Red}{\text{DELETE}}$
-Delete a bom from the database
+Delete a BOM from the database.
+
 ***
 
 ## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID}
-### Gets a bom from the db
+### Gets a BOM from the db by Onshape key
 ### $\color{blue}{\text{GET}}$
-Get a specific bom from the database based on the document ID, wvm Type, wvm ID, element ID and bom ID
+Get a specific BOM from the database based on document ID, wvm Type, wvm ID, element ID, and BOM ID.
+
 ***
 
 ## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID}
-### Create / Modify a bom from the database
+### Create / Modify a BOM from the database by Onshape key
 ### $\color{Green}{\text{POST}}$
-Modify a bom from the database if does not exists create one
+Modify a BOM in the database by Onshape key; if it does not exist, create one.
+
 ***
 
-## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID
-### Delete a bom from the database
+## /api/db/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/b/{bomID}
+### Delete a BOM from the database by Onshape key
 ### $\color{Red}{\text{DELETE}}$
-Delete a bom from the database
+Delete a BOM from the database based on Onshape key.
+
 ***
 
-## /api/db/workorder/all
-### Gets all the work orders from the database
+## /api/db/workOrder/all
+### Gets all work orders from the database
 ### $\color{blue}{\text{GET}}$
-Get all the work orders on the database sorted based on the ID
+Get all work orders in the database.
+
 ***
 
-## /api/db/workorder/id/{workorderID}
+## /api/db/workOrder/id/{id}
 ### Gets a work order from the db
 ### $\color{blue}{\text{GET}}$
-Get a specific work order from the database based on the work order id.
+Get a specific work order from the database based on the work order ID.
+
 ***
 
-## /api/db/workorder/id/{workorderID}
-### Create / Modify a work order from the database
+## /api/db/workOrder/id/{id}
+### Create / Modify a work order in the database
 ### $\color{Green}{\text{POST}}$
-Modify a work order from the database if does not exists create one
+Modify a work order in the database; if it does not exist, create one.
+
 ***
 
-## /api/db/workorder/id/{workorderID}
+## /api/db/workOrder/id/{id}
 ### Delete a work order from the database
 ### $\color{Red}{\text{DELETE}}$
-Delete a work order from the database
+Delete a work order from the database.
+
 ***
 
 ## /api/enum/productionType/all
 ### Get data of all production types
 ### $\color{blue}{\text{GET}}$
-Gets all the production types
+Gets all the production types.
+
 ***
 
 ## /api/enum/productionType/id/{id}
 ### Get data of a specific production type
 ### $\color{blue}{\text{GET}}$
-Get a enum data of a production type
+Get enum data for a specific production type ID.
+
 ***
 
 ## /api/enum/status/all
 ### Get data of all statuses
 ### $\color{blue}{\text{GET}}$
-Gets all the statuses
+Gets all the statuses.
+
 ***
 
 ## /api/enum/status/id/{id}
 ### Get data of a specific status
 ### $\color{blue}{\text{GET}}$
-Get a enum data of a status
+Get enum data for a specific status ID.
+
 ***
 
 ## /api/onshape/
-### Check for connection to onshape
+### Check connection to Onshape
 ### $\color{blue}{\text{GET}}$
-check if there is a connection to onshape
+Check if there is an active connection to Onshape.
+
 ***
 
 ## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Gets a part data from onshape
+### Gets part data from Onshape
 ### $\color{blue}{\text{GET}}$
-Gets the onshape data of a part
+Gets the Onshape data for a specific part.
+
 ***
 
 ## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}
-### Modify a part data to onshape
+### Modify part data in Onshape
 ### $\color{Green}{\text{POST}}$
-Modify a part data in onshape if found
+Modify part data in Onshape if found.
+
 ***
 
 ## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}
-### Gets a bom data from onshape
+### Gets BOM data from Onshape
 ### $\color{blue}{\text{GET}}$
-Gets the onshape data of a bom
+Gets the Onshape data for a BOM.
+
 ***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/thumbnail
+### Get part thumbnail
+### $\color{blue}{\text{GET}}$
+Gets default or default-sized thumbnail of a part from Onshape.
+
+***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/thumbnail/s/{size}
+### Get part thumbnail with specific size
+### $\color{blue}{\text{GET}}$
+Gets the thumbnail of a part with a specified size constraint.
+
+***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/thumbnail
+### Set part thumbnail
+### $\color{Green}{\text{POST}}$
+Upload/update binary image data for a part thumbnail.
+
+***
+
+## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/thumbnail
+### Get BOM element thumbnail
+### $\color{blue}{\text{GET}}$
+Gets default-sized thumbnail for a BOM element from Onshape.
+
+***
+
+## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/thumbnail/s/{size}
+### Get BOM element thumbnail with specific size
+### $\color{blue}{\text{GET}}$
+Gets element thumbnail with a specified size constraint.
+
+***
+
+## /api/onshape/bom/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/thumbnail
+### Set BOM element thumbnail
+### $\color{Green}{\text{POST}}$
+Upload/update binary image data for a BOM element thumbnail.
+
+***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/stl
+### Export STL
+### $\color{blue}{\text{GET}}$
+Exports the specified Onshape part as an STL CAD file.
+
+***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/parasolid
+### Export Parasolid
+### $\color{blue}{\text{GET}}$
+Exports the specified Onshape part as a Parasolid CAD file.
+
+***
+
+## /api/onshape/part/d/{documentID}/wvmT/{wvmType}/wvmI/{wvmID}/e/{elementID}/p/{partID}/solidworks
+### Export Solidworks
+### $\color{blue}{\text{GET}}$
+Exports the specified Onshape part as a Solidworks file format.
+
+***
+
+## /api/drive/
+### Check Google Drive Connection
+### $\color{blue}{\text{GET}}$
+Checks connection health/status with the configured Google Drive service.
+
+***
+
+## /api/drive/file/id/{fileID}
+### Get file metadata/content from Google Drive
+### $\color{blue}{\text{GET}}$
+Gets a specific file from Google Drive using its unique file ID.
+
+***
+
+## /api/drive/file/name/{fileName}/mime/{mimeType}/folder/{folderID}
+### Upload file to Google Drive
+### $\color{blue}{\text{GET}}$
+Uploads raw file content to a specific folder on Google Drive.
+
+***
+
+## /api/drive/file/id/{fileID}
+### Delete file from Google Drive
+### $\color{Red}{\text{DELETE}}$
+Deletes a file from Google Drive by its file ID.
+
+***
+
+## /api/drive/folder/id/{folderID}
+### Get files from Google Drive folder
+### $\color{blue}{\text{GET}}$
+Retrieves a list of files contained inside a specified Google Drive folder.
